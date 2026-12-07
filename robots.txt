@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comfy-vacherin-83842.netlify.app/sitemap.xml

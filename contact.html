@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Contact Gaming Through the Years using the feedback form to suggest game reviews, gaming hardware topics, or classic games worth exploring next." name="description"/>
+<title>Contact &amp; Feedback Form | Gaming Through the Years</title>
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="https://comfy-vacherin-83842.netlify.app/contact.html" rel="canonical"/>
+<meta property="og:title" content="Contact &amp; Feedback Form | Gaming Through the Years"/>
+<meta property="og:description" content="Contact Gaming Through the Years using the feedback form to suggest game reviews, gaming hardware topics, or classic games worth exploring next."/>
+<meta property="og:image" content="https://comfy-vacherin-83842.netlify.app/images/elden-ring-gameplay.jpg"/>
+<meta property="og:url" content="https://comfy-vacherin-83842.netlify.app/contact.html"/>
+<meta property="og:type" content="website"/>
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><p class="site-name">Gaming Through the Years</p><nav aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="gaming.html">Gaming</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="reviews.html">Game Reviews</a></li><li><a href="sources.html">Game Sources</a></li><li><a href="older-games.html">Older Games</a></li><li><a aria-current="page" href="contact.html">Contact</a></li></ul></nav></div></header>
+<main id="main-content"><section class="page-intro"><h1>Contact</h1><p>Have a suggestion for a game, hardware topic, or review? Share your feedback using the form below.</p></section><section><h2>Send a message</h2><form name="contact" action="thank-you.html" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="contact"/>
+<p hidden><label>Leave this field blank: <input name="bot-field" /></label></p>
+<div class="form-group">
+<label for="full-name">Full Name *</label>
+<input autocomplete="name" id="full-name" name="full-name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input aria-describedby="email-hint" autocomplete="email" id="email" name="email" required="" type="email"/>
+<p class="form-hint" id="email-hint">
+                  Enter a valid email address, such as player@example.com.
+               </p>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number (Optional)</label>
+<input aria-describedby="phone-hint" autocomplete="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter a phone number in the format 123-456-7890." type="tel"/>
+<p class="form-hint" id="phone-hint">
+                  If provided, use the format 123-456-7890.
+               </p>
+</div>
+<div class="form-group">
+<label for="topic">Contact Topic *</label>
+<select id="topic" name="topic" required="">
+<option value="">Select a topic</option>
+<option value="gaming">Gaming</option>
+<option value="hardware">Hardware</option>
+<option value="reviews">Game Reviews</option>
+<option value="older-games">Older Games</option>
+<option value="other">Other</option>
+</select>
+</div>
+<fieldset>
+<legend>Preferred Contact Method *</legend>
+<div class="choice-group">
+<input id="contact-email" name="contact-method" required="" type="radio" value="email"/>
+<label for="contact-email">Email</label>
+</div>
+<div class="choice-group">
+<input id="contact-phone" name="contact-method" type="radio" value="phone"/>
+<label for="contact-phone">Phone</label>
+</div>
+</fieldset>
+<div class="form-group">
+<label for="message">Your Message *</label>
+<textarea aria-describedby="message-hint" id="message" maxlength="1000" minlength="10" name="message" required="" rows="6"></textarea>
+<p class="form-hint" id="message-hint">
+                  Describe your suggestion or question in at least 10 characters.
+               </p>
+</div>
+<div class="choice-group">
+<input id="newsletter" name="newsletter" type="checkbox" value="yes"/>
+<label for="newsletter">
+                  I would like to receive gaming website updates.
+               </label>
+</div>
+<button type="submit">Submit Message</button>
+</form><p class="form-hint">Messages are submitted securely through Netlify Forms.</p></section></main>
+<footer class="site-footer"><p>© 2026 Kyler Dulaney · Gaming Through the Years</p></footer>
+</body>
+</html>
